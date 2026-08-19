@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instructional Design and Technology Course Hub</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f7f9fc;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #eaf2f8;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin-bottom: 10px;
+      color: #2c3e50;
+    }
+
+    header p {
+      max-width: 800px;
+      margin: 8px auto;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      background-color: white;
+      padding: 25px;
+      margin-bottom: 25px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    }
+
+    h2 {
+      color: #2c3e50;
+      border-bottom: 2px solid #eaf2f8;
+      padding-bottom: 8px;
+    }
+
+    .announcement,
+    .assignment {
+      margin-bottom: 15px;
+      padding: 12px;
+      background-color: #f8fbfd;
+      border-radius: 6px;
+    }
+
+    a {
+      color: #2874a6;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #eaf2f8;
+      margin-top: 30px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        padding: 25px 15px;
+      }
+
+      main {
+        margin: 20px auto;
+        padding: 0 12px;
+      }
+
+      section {
+        padding: 18px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Instructional Design and Technology</h1>
+    <p><strong>Instructor:</strong> Yang Hao</p>
+
+    <p>
+      This course focuses on improving classroom teaching and learning
+      through the ADDIE model. Students will learn how to analyse existing
+      teaching practices, redesign learning activities, integrate appropriate
+      technology, and evaluate the effectiveness of instruction.
+    </p>
+  </header>
+
+  <main>
+
+    <!-- Announcements Section -->
+    <section>
+      <h2>Announcements</h2>
+
+      <div class="announcement">
+        <strong>Weekly Update</strong>
+        <p>Please review this week's learning materials before the next class.</p>
+      </div>
+
+      <div class="announcement">
+        <strong>Assignment Reminder</strong>
+        <p>Please check the assignment requirements and submission deadline.</p>
+      </div>
+
+      <div class="announcement">
+        <strong>Weekly Lecture Slides</strong>
+        <p>This week's lecture slides are now available in the Resources section.</p>
+      </div>
+    </section>
+
+
+    <!-- Resources Section -->
+    <section>
+      <h2>Resources</h2>
+
+      <ul>
+        <li>
+          <a href="https://example.com" target="_blank">
+            Weekly Lecture Slides
+          </a>
+        </li>
+
+        <li>
+          <a href="https://example.com" target="_blank">
+            ADDIE Model Learning Resource
+          </a>
+        </li>
+
+        <li>
+          <a href="https://example.com" target="_blank">
+            Instructional Design Reading
+          </a>
+        </li>
+      </ul>
+    </section>
+
+
+    <!-- Assignments Section -->
+    <section>
+      <h2>Assignments</h2>
+
+      <div class="assignment">
+        <strong>Assignment 1: Classroom Analysis</strong>
+        <p>Due Date: To be announced</p>
+      </div>
+
+      <div class="assignment">
+        <strong>Assignment 2: Instructional Redesign</strong>
+        <p>Due Date: To be announced</p>
+      </div>
+
+      <div class="assignment">
+        <strong>Assignment 3: Final Learning Design Project</strong>
+        <p>Due Date: To be announced</p>
+      </div>
+    </section>
+
+
+    <!-- Contact Section -->
+    <section>
+      <h2>Contact</h2>
+
+      <p><strong>Instructor:</strong> Yang Hao</p>
+      <p><strong>Email:</strong> your-email@example.com</p>
+      <p><strong>Office Hours:</strong> To be announced</p>
+    </section>
+
+  </main>
+
+
+  <footer>
+    <p>
+      Instructional Design and Technology Course Hub
+    </p>
+
+    <p>
+      This course hub was created with the assistance of generative AI.
+      All content has been reviewed by the instructor.
+    </p>
+  </footer>
+
+</body>
+</html>
